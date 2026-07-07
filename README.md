@@ -1,31 +1,97 @@
-Landing Page
+# 🌿 Hyphen Skincare Landing Page
+
+A modern, responsive landing page developed as **Task 1** for the **Oasis Infobyte Web Development and Designing Internship**. The project showcases a skincare brand through an elegant and user-friendly interface using HTML and CSS.
+
+---
 
 ## 🔗 Live Demo
 
-👉 [Click here to view the live site](https://github.com/fawzaana06/OIBSIP)
+ 👉 [View Live Website](https://fawzaana06.github.io/OIBSIP/)
 
-## 📄 Project Description
+---
 
-The landing page is designed to showcase a brand that offers 100% natural, vegan, and eco-friendly skincare products. It features:
+## 📌 Project Overview
 
-- Clean and minimal layout
-- Hero section with headline and call-to-action
-- Features section highlighting product qualities
-- Product showcase with visuals
-- Footer with certifications and contact info
+The Hyphen Skincare Landing Page is designed to provide an engaging user experience while presenting premium skincare products in a clean and visually appealing layout. The website highlights the brand's values, featured products, certifications, and customer-focused design.
 
-## ✅ Features
-- Responsive design
-- Navigation bar with smooth links
-- Hero section with image 
-- Informational sections (Why Choose Us, Our Benefits)
-- Footer with social icons
+---
+
+## ✨ Features
+
+- Responsive and mobile-friendly design
+- Clean and modern user interface
+- Attractive hero section with call-to-action
+- Product showcase section
+- Brand highlights and feature cards
+- Newsletter subscription section
+- Professional footer with certifications and social media links
+- Organized HTML and CSS structure
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- Git
+- GitHub
+- GitHub Pages
+
+---
 
 ## 🎯 Objective
-To practice modern HTML and CSS techniques while designing a professional and visually appealing landing page for a skincare brand.
 
-## 📚 What I Learned
-- How to structure a semantic HTML5 page
-- Responsive styling with media queries
-- Aligning content using Flexbox and Grid
+The objective of this project is to strengthen front-end web development skills by creating a professional landing page using HTML and CSS while following responsive design principles and modern UI practices.
 
+---
+
+## 📚 Learning Outcomes
+
+During this project, I learned:
+
+- Building responsive web layouts using HTML and CSS
+- Creating reusable UI components
+- Styling webpages using Flexbox and CSS Grid
+- Managing project files using Git and GitHub
+- Hosting websites using GitHub Pages
+- Improving webpage structure and user experience
+
+---
+
+## 📂 Project Structure
+
+```
+OIBSIP/
+│
+├── index.html
+├── README.md
+├── css/
+│   └── style.css
+└── images/
+```
+
+---
+
+## 🚀 Future Improvements
+
+- Add JavaScript for interactive features
+- Improve accessibility
+- Add animations and transitions
+- Integrate product filtering
+- Connect newsletter to a backend service
+
+---
+
+## 👩‍💻 Developed By
+
+Fawzaana Faatima R
+
+Web Development and Designing Intern
+
+Oasis Infobyte
+
+---
+
+## 📜 License
+
+This project was created for educational and internship purposes.
